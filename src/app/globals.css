@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+:root {
+  --oryveth-forest: #123C32;
+  --oryveth-emerald: #23856D;
+  --oryveth-gold: #E9B949;
+  --oryveth-ivory: #FAF8F1;
+  --oryveth-white: #FFFFFF;
+  --oryveth-charcoal: #172521;
+  --oryveth-muted: #66756F;
+  --oryveth-border: rgba(18, 60, 50, 0.12);
+}
+
+@theme inline {
+  --color-forest: #123C32;
+  --color-emerald: #23856D;
+  --color-gold: #E9B949;
+  --color-ivory: #FAF8F1;
+  --color-charcoal: #172521;
+  --color-muted: #66756F;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--oryveth-ivory);
+  color: var(--oryveth-charcoal);
+}
+
+body {
+  background-color: var(--oryveth-ivory);
+  color: var(--oryveth-charcoal);
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-editorial {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+/* Editorial italic emphasis */
+.italic-accent {
+  font-family: var(--font-playfair), Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* Subtle organic grain overlay */
+.bg-grain {
+  background-image: radial-gradient(rgba(18, 60, 50, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Continuous Marquee Animation */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Floating subtle leaf / emblem */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(3deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF8F1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(18, 60, 50, 0.25);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #123C32;
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Focus visible ring */
+:focus-visible {
+  outline: 2px solid #E9B949;
+  outline-offset: 3px;
+}
+
+/* Print styles for donation acknowledgment */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}
