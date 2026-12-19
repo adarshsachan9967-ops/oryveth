@@ -26,11 +26,12 @@ export const defaultSiteSettings: SiteSettings = {
     "Empowering Lives. Inspiring Hope. Transforming Communities.",
   logo_url: null,
   logo_dark_url: null,
-  contact_email: null, // Configurable in Admin Panel
-  contact_phone: null, // Configurable in Admin Panel
-  whatsapp_number: null,
-  whatsapp_enabled: false,
-  office_address: null, // Configurable in Admin Panel
+  contact_email: "Oryvethfoundation@gmail.com",
+  contact_phone: "+91 8859262557",
+  whatsapp_number: "+91 8859262557",
+  whatsapp_enabled: true,
+  office_address:
+    "G112, 1st Floor, Commercial Complex, Park Town, Shahpur Bamheta, Ghaziabad - 201002, Uttar Pradesh",
   working_hours: "Monday – Saturday, 9:30 AM – 6:00 PM",
   google_maps_embed_url: null,
   founder_name: null, // Configurable in Admin Panel (not invented)

@@ -82,6 +82,8 @@ export default async function RootLayout({
     description: settings.secondary_tagline,
     url: siteUrl,
     ...(settings.contact_email ? { email: settings.contact_email } : {}),
+    ...(settings.contact_phone ? { telephone: settings.contact_phone } : {}),
+    ...(settings.office_address ? { address: settings.office_address } : {}),
   };
 
   return (
