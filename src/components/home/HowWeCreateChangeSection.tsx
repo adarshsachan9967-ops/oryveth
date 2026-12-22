@@ -3,6 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { SearchCheck, Lightbulb, HandHelping, BarChart3 } from "lucide-react";
+import { Tilt3DCard } from "@/components/ui/Tilt3DCard";
 
 const steps = [
   {
@@ -61,22 +62,33 @@ export function HowWeCreateChangeSection() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.2 }}
                   transition={{ duration: 0.55, delay: idx * 0.1 }}
-                  className="relative bg-white p-7 rounded-2xl border border-[#123C32]/10 shadow-sm flex flex-col gap-4"
+                  className="relative"
                 >
-                  <div className="flex items-center justify-between">
-                    <div className="h-12 w-12 rounded-2xl bg-[#123C32] text-[#E9B949] flex items-center justify-center shadow-sm">
-                      <Icon className="h-5 w-5" />
+                  <Tilt3DCard
+                    intensity={9}
+                    className="bg-white p-7 rounded-2xl border border-[#123C32]/10 shadow-sm flex flex-col gap-4"
+                  >
+                    <div
+                      style={{ transform: "translateZ(20px)" }}
+                      className="flex items-center justify-between"
+                    >
+                      <div className="h-12 w-12 rounded-2xl bg-[#123C32] text-[#E9B949] flex items-center justify-center shadow-sm">
+                        <Icon className="h-5 w-5" />
+                      </div>
+                      <span className="font-serif text-3xl font-semibold text-[#123C32]/20">
+                        {step.num}
+                      </span>
                     </div>
-                    <span className="font-serif text-3xl font-semibold text-[#123C32]/20">
-                      {step.num}
-                    </span>
-                  </div>
-                  <h3 className="font-serif text-xl font-semibold text-[#123C32]">
-                    {step.title}
-                  </h3>
-                  <p className="text-sm text-[#66756F] leading-relaxed">
-                    {step.desc}
-                  </p>
+                    <h3
+                      style={{ transform: "translateZ(14px)" }}
+                      className="font-serif text-xl font-semibold text-[#123C32]"
+                    >
+                      {step.title}
+                    </h3>
+                    <p className="text-sm text-[#66756F] leading-relaxed">
+                      {step.desc}
+                    </p>
+                  </Tilt3DCard>
                 </motion.div>
               );
             })}

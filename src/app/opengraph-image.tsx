@@ -133,7 +133,7 @@ export default function OpenGraphImage() {
           }}
         >
           <span>Education • Healthcare • Women Empowerment • Environment</span>
-          <span style={{ color: "#FAF8F1" }}>oryveth.org</span>
+          <span style={{ color: "#FAF8F1" }}>www.oryveth.co.in</span>
         </div>
       </div>
     ),

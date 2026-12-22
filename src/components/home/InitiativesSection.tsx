@@ -15,6 +15,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import type { Initiative } from "@/types";
+import { Tilt3DCard } from "@/components/ui/Tilt3DCard";
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   BookOpen,
@@ -66,14 +67,19 @@ export function InitiativesSection({
                 : "lg:col-span-6";
 
             return (
-              <motion.article
+              <motion.div
                 key={item.id}
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.55, delay: (idx % 3) * 0.08 }}
-                className={`${colSpan} group relative rounded-2xl overflow-hidden bg-[#FAF8F1] border border-[#123C32]/12 hover:border-[#23856D]/50 transition-colors flex flex-col`}
+                className={`${colSpan}`}
               >
+                <Tilt3DCard
+                  intensity={7}
+                  className="group relative rounded-2xl overflow-hidden bg-[#FAF8F1] border border-[#123C32]/12 hover:border-[#23856D]/50 transition-colors flex flex-col"
+                >
+                  <article className="flex-1 flex flex-col">
                 <div className="relative h-60 sm:h-64 overflow-hidden">
                   <Image
                     src={item.hero_image_url}
@@ -108,7 +114,9 @@ export function InitiativesSection({
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1.5" />
                   </Link>
                 </div>
-              </motion.article>
+                  </article>
+                </Tilt3DCard>
+              </motion.div>
             );
           })}
         </div>

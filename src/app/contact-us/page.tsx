@@ -103,7 +103,7 @@ export default function ContactUsPage() {
                     </div>
                     <p>
                       {settings.office_address ||
-                        "Configurable via Admin Panel once registered address is finalized."}
+                        "G112, 1st Floor, Commercial Complex, Park Town, Shahpur Bamheta, Ghaziabad - 201002, Uttar Pradesh"}
                     </p>
                   </div>
                 </div>
@@ -111,20 +111,28 @@ export default function ContactUsPage() {
                   <Mail className="h-5 w-5 text-[#23856D] shrink-0 mt-0.5" />
                   <div>
                     <div className="font-semibold text-[#123C32]">Email</div>
-                    <p>
-                      {settings.contact_email ||
-                        "Configurable via Admin Panel."}
-                    </p>
+                    <a
+                      href={`mailto:${
+                        settings.contact_email || "Oryvethfoundation@gmail.com"
+                      }`}
+                      className="hover:text-[#123C32] hover:underline"
+                    >
+                      {settings.contact_email || "Oryvethfoundation@gmail.com"}
+                    </a>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
                   <Phone className="h-5 w-5 text-[#23856D] shrink-0 mt-0.5" />
                   <div>
-                    <div className="font-semibold text-[#123C32]">Phone</div>
-                    <p>
-                      {settings.contact_phone ||
-                        "Configurable via Admin Panel."}
-                    </p>
+                    <div className="font-semibold text-[#123C32]">Mobile</div>
+                    <a
+                      href={`tel:${(
+                        settings.contact_phone || "+918859262557"
+                      ).replace(/\s+/g, "")}`}
+                      className="hover:text-[#123C32] hover:underline"
+                    >
+                      {settings.contact_phone || "+91 8859262557"}
+                    </a>
                   </div>
                 </div>
                 {settings.working_hours && (

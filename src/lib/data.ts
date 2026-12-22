@@ -720,7 +720,14 @@ export async function getSiteSettings(): Promise<SiteSettings> {
       .eq("key", "global")
       .single();
     if (error || !data) return defaultSiteSettings;
-    return { ...defaultSiteSettings, ...data } as SiteSettings;
+    return {
+      ...defaultSiteSettings,
+      ...Object.fromEntries(
+        Object.entries(data).filter(
+          ([, v]) => v !== null && v !== undefined && v !== ""
+        )
+      ),
+    } as SiteSettings;
   } catch {
     return defaultSiteSettings;
   }

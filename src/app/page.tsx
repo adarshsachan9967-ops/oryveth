@@ -23,6 +23,7 @@ import { VisionMissionValuesSection } from "@/components/home/VisionMissionValue
 import { FeaturedCausesSection } from "@/components/home/FeaturedCausesSection";
 import { VideoStorySection } from "@/components/home/VideoStorySection";
 import { HowWeCreateChangeSection } from "@/components/home/HowWeCreateChangeSection";
+import { Interactive3DImpactPrism } from "@/components/home/Interactive3DImpactPrism";
 import { SpotlightsSection } from "@/components/home/SpotlightsSection";
 import { StoriesAndFounderSection } from "@/components/home/StoriesAndFounderSection";
 import { VolunteerAndEventsSection } from "@/components/home/VolunteerAndEventsSection";
@@ -85,6 +86,9 @@ export default async function HomePage() {
 
       {/* Section 09: How We Create Change */}
       <HowWeCreateChangeSection />
+
+      {/* 3D Interactive Ecosystem of Change */}
+      <Interactive3DImpactPrism />
 
       {/* Sections 10, 11, 12, 13: Education, Healthcare, Women Empowerment & Environment Spotlights */}
       <SpotlightsSection />

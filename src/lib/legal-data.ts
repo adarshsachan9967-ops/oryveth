@@ -32,7 +32,13 @@ Essential cookies are used to support website functionality and user preferences
 ## 7. Your Privacy Rights
 You may request access to, correction of, or deletion of your personal information, or withdraw consent for communications at any time by contacting our designated team via the Contact Us page.
 
-## 8. Policy Updates
+## 8. Contact Information & Policy Updates
+For any privacy questions, data access/deletion requests, or policy updates, contact us at:
+- **Organization:** ORYVETH
+- **Address:** G112, 1st Floor, Commercial Complex, Park Town, Shahpur Bamheta, Ghaziabad - 201002, Uttar Pradesh
+- **Email:** Oryvethfoundation@gmail.com
+- **Mobile:** +91 8859262557
+
 This Privacy Policy may be updated periodically. Any revisions will be posted on this page with an updated review date.`,
   },
   "terms-and-conditions": {
@@ -58,8 +64,10 @@ This website may contain links to third-party resources for informational conven
 ## 6. Limitation of Liability
 ORYVETH strives to keep all information accurate and up to date, but provides website content on an "as is" basis without warranties of any kind. To the extent permitted by law, ORYVETH shall not be liable for indirect or consequential damages arising from website use.
 
-## 7. Governing Law
-These Terms & Conditions shall be governed by and construed in accordance with the applicable laws of India, subject to the jurisdiction of competent courts as finalized in the Trust's registered deed.`,
+## 7. Governing Law & Contact
+These Terms & Conditions shall be governed by and construed in accordance with the applicable laws of India, subject to the jurisdiction of competent courts in Ghaziabad, Uttar Pradesh.
+
+For questions regarding these Terms, contact **Oryvethfoundation@gmail.com** or **+91 8859262557** (G112, 1st Floor, Commercial Complex, Park Town, Shahpur Bamheta, Ghaziabad - 201002, Uttar Pradesh).`,
   },
   "donation-refund-policy": {
     slug: "donation-refund-policy",
@@ -76,7 +84,7 @@ Refund requests may be considered in the following circumstances:
 - **Unauthorized Transactions:** Proven unauthorized use of a payment instrument, subject to verification.
 
 ## 3. How to Request a Refund
-To request a refund review, please contact us within 7 calendar days of the transaction date via our Contact Us page or official support email (once configured), including:
+To request a refund review, please contact us within 7 calendar days of the transaction date at **Oryvethfoundation@gmail.com** or **+91 8859262557** (or via our Contact Us page), including:
 - Donor full name and email address
 - Transaction reference / receipt number
 - Date and amount of transaction
@@ -99,8 +107,8 @@ These cookies are necessary for core website operations, including session secur
 ## 3. Optional Analytics Cookies
 When configured and consented to by you, privacy-conscious analytics cookies help us understand which initiatives and articles visitors find most helpful so we can improve our outreach.
 
-## 4. Managing Your Preferences
-You can update or withdraw your cookie preferences at any time using the cookie consent banner or your browser settings.`,
+## 4. Managing Your Preferences & Contact
+You can update or withdraw your cookie preferences at any time using the cookie consent banner or your browser settings. For questions, email **Oryvethfoundation@gmail.com** or call **+91 8859262557**.`,
   },
   disclaimer: {
     slug: "disclaimer",
@@ -135,6 +143,6 @@ ORYVETH is committed to ensuring digital accessibility for people of all abiliti
 - Descriptive alternative text for images and bilingual (English/Hindi) support for key navigation.
 
 ## 3. Feedback & Support
-If you encounter any accessibility barrier on our website, please reach out through our Contact Us page so we can address it promptly.`,
+If you encounter any accessibility barrier on our website, please reach out to us at **Oryvethfoundation@gmail.com**, call **+91 8859262557**, or write to G112, 1st Floor, Commercial Complex, Park Town, Shahpur Bamheta, Ghaziabad - 201002, Uttar Pradesh, so we can address it promptly.`,
   },
 };
